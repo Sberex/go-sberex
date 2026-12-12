@@ -33,3 +33,14 @@ Dashboard figures are explicitly illustrative; net income/APR are mathematically
 ## Host limits
 
 GitHub Pages manages cache and HTTP security headers. CSP and referrer policy are supplied as HTML metadata; unsupported server-header controls are documented in README. HTTPS and custom-domain build status are checked separately at publication. The apex sberex.com and app.sberex.com services are outside the landing deployment.
+
+## Publication result
+
+Published to `Sberex/go-sberex` **gh-pages**, commit **eacbeac0d26663347f9b07027c45fb589c1d4855**. GitHub Pages reports **built**, custom domain **www.sberex.com**, and its certificate **approved** (expires 12 March 2027).
+
+Live checks at https://www.sberex.com/ on 12 December 2026:
+
+- HTML plus all ten referenced static/support files returned **HTTP 200** and matched local production output byte-for-byte, including the social image, fonts, sitemap and robots.
+- Chromium mobile smoke test: expected heading/title, working section anchors below the sticky header, menu closes on selection, no overflow, no console errors, no third-party requests. The managed browser test bypassed its local proxy certificate verification; the separate live curl/urllib HTTPS checks used normal TLS validation successfully.
+- `www` DNS now points to `sberex.github.io`. Only the existing landing Pages target was published. DeFiMon remained clean and its `app.sberex.com` custom domain and enforced HTTPS remained unchanged.
+- **Remaining host setting:** GitHub reports `https_enforced: false`. HTTPS itself works with the approved certificate, but HTTP is not yet redirected. The GitHub integration rejected the Pages settings PUT with **HTTP 403: Resource not accessible by integration**. A repository administrator must enable **Enforce HTTPS** at https://github.com/Sberex/go-sberex/settings/pages. No broader domain or application DNS change is needed.
