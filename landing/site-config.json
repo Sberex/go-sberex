@@ -1,0 +1,27 @@
+{
+  "reviewed": "2026-12-12",
+  "networks": [
+    "Ethereum",
+    "Arbitrum",
+    "Base",
+    "Plasma",
+    "BNB Smart Chain",
+    "Avalanche",
+    "Monad",
+    "Arc"
+  ],
+  "protocols": [
+    "Aave",
+    "Morpho",
+    "Fluid",
+    "Compound",
+    "Euler",
+    "Spark",
+    "Pendle",
+    "Uniswap",
+    "Sky",
+    "Ethena",
+    "Lista DAO",
+    "Curve LlamaLend"
+  ]
+}
