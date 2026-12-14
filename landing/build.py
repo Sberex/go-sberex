@@ -12,7 +12,7 @@ if out==p or p not in out.parents:
     raise SystemExit('Output must be a subdirectory of landing/.')
 if out.exists(): shutil.rmtree(out)
 out.mkdir(parents=True)
-for f in ['index.html','styles.css','main.js','robots.txt','sitemap.xml']:
+for f in ['index.html','styles.css','main.js','favicon.ico','apple-touch-icon.png','robots.txt','sitemap.xml']:
     shutil.copy2(p/f,out/f)
 shutil.copytree(p/'assets',out/'assets')
 index=(out/'index.html').read_text()
