@@ -48,4 +48,4 @@ GitHub Pages controls caching and HTTP headers. Fingerprinted assets tolerate it
 
 ## Verification and artwork
 
-See `docs/verification.md` for actual test results and limits. Desktop/mobile screenshots are in `docs/screenshots/`. `docs/og.css` records the styling used to render the original social artwork in Chromium with the same local fonts. No third-party logos are downloaded or imitated; network initials and protocol names are plain text.
+See `docs/verification.md` for actual test results and limits. Desktop/mobile screenshots are in `docs/screenshots/`. `docs/og.css` records the styling used to render the original social artwork in Chromium with the same local fonts. Network tiles show the official chain logos as inline SVGs from `assets/networks/<name>.svg` (sourced from the MIT-licensed `@web3icons/core` 4.0.62 branded network set; file name = network label in lower case with spaces as hyphens, e.g. `bnb-smart-chain.svg`). Add a logo file whenever a network is added to `site-config.json`. Protocol names remain plain text.
