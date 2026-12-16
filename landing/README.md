@@ -19,7 +19,7 @@ For a separate public preview, use `python3 landing/build.py --preview`; this om
 
 `site-config.json` is the single source of truth for network/protocol labels. Review it against the deployed DeFiMon release before changing coverage. Last reviewed 12 December 2026: eight networks and twelve protocol families. The existing deployed application includes Savings Stablecoins, Leveraged Borrowing Strategy Search, Cookbook public position snapshots and configurable liquidity/utilization alerts. Claims intentionally exclude complete coverage, continuous monitoring guarantees and live-data guarantees.
 
-The dashboard illustration is static sample data: $500,000 net value, $4,200 estimated monthly income and 10.08% annualized income ($4,200 × 12 / $500,000). Health factor 1.08 is a protocol-specific illustrative high-risk example, not a universal threshold. No actual wallet appears.
+The hero shows an actual DeFiMon screenshot (`assets/product/defimon-wallet-overview-{960,1440}.webp`, Wallet Overview of the app's built-in illustrative example at 1440×900, captured 16 December 2026). Its balances are fictional, no wallet address or live user data appears, and the caption says so. Retake it when the app's Wallet Overview changes noticeably: open app.sberex.com, choose *Explore an example*, scroll so the "Example only" banner sits under the top bar, capture 1440×900, and save WebP at quality 82 in both widths (about 70 KB and 37 KB).
 
 ## Deployment
 
